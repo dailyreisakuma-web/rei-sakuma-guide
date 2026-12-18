@@ -1,3 +1,21 @@
+const unitNames = {
+    fine: "fine",
+    trickstar: "Trickstar",
+    ryuseitai: "RYUSEITAI",
+    alkaloid: "ALKALOID",
+    undead: "UNDEAD",
+    rabits: "Ra*bits",
+    akatsuki: "AKATSUKI",
+    "mellow-dear-us": "MELLOW DEAR US",
+    eden: "Eden",
+    valkyrie: "Valkyrie",
+    "2wink": "2wink",
+    crazyb: "Crazy:B",
+    knights: "Knights",
+    switch: "Switch",
+    other: "Other"
+};
+
 let stories = [];
 let charactersById = new Map();
 function createElement(tag, className, text) {
