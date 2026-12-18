@@ -305,8 +305,8 @@ content.appendChild(
     const isOpen = pointersDropdown.hidden;
     pointersDropdown.hidden = !isOpen;
     pointersButton.textContent = isOpen
-    ? "Rei Pointers -"
-      : "Rei Pointers +";
+    ? "Rei Pointers ⌃"
+      : "Rei Pointers ⌄";
     pointersButton.setAttribute (
       "aria-expanded",
       String(isOpen)
