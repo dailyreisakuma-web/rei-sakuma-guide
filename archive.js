@@ -104,7 +104,7 @@ const matchesUnit =
     return unitMembers.every(id =>
       (story.characters || []).includes(id)
       );
-  }];
+  });
 
 
     
