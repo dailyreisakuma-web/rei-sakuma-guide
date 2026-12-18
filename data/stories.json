@@ -54,10 +54,51 @@
       "id": "chiaki",
       "name": "Chiaki Morisawa",
       "unit": "ryuseitai",
-      "agency": "rhythm-link",
+      "agency": "starpro",
       "image": "./images/chiaki.webp"
     },
-    
+     {
+      "id": "kanata",
+      "name": "Kanata Shinkai",
+      "unit": "ryuseitai",
+      "agency": "starpro",
+      "image": "./images/kanata.webp"
+    },
+      {
+      "id": "tetora",
+      "name": "Tetora Nagumo",
+      "unit": "ryuseitai",
+      "agency": "starpro",
+      "image": "./images/tetora.webp"
+    },
+      {
+      "id": "midori",
+      "name": "Midori Takamine",
+      "unit": "ryuseitai",
+      "agency": "starpro",
+      "image": "./images/midori.webp"
+    },
+      {
+      "id": "shinobu",
+      "name": "Shinobu",
+      "unit": "ryuseitai",
+      "agency": "starpro",
+      "image": "./images/shinobu.webp"
+    },
+     {
+      "id": "hiiro",
+      "name": "Hiiro Amagi",
+      "unit": "alkaloid",
+      "agency": null,
+      "image": "./images/hiiro.webp"
+    },
+     {
+      "id": "aira",
+      "name": "Aira",
+      "unit": "alkaloid",
+      "agency": null,
+      "image": "./images/aira.webp"
+    },
      {
       "id": "mayoi",
       "name": "Mayoi Ayase",
@@ -66,11 +107,39 @@
       "image": "./images/mayoi.webp"
     },
      {
+      "id": "tatsumi",
+      "name": "Tatsumi Kazehaya",
+      "unit": "alkaloid",
+      "agency": null,
+      "image": "./images/tatsumi.webp"
+    },
+     {
+      "id": "rinne",
+      "name": "Rinne Amagi",
+      "unit": "crazyb",
+      "agency": null,
+      "image": "./images/rinne.webp"
+    },
+     {
+      "id": "himeru",
+      "name": "HiMERU",
+      "unit": "crazyb",
+      "agency": null,
+      "image": "./images/himeru.webp"
+    },
+     {
       "id": "kohaku",
       "name": "Kohaku Oukawa",
       "unit": "crazyb",
       "agency": null,
       "image": "./images/kohaku.webp"
+    },
+     {
+      "id": "niki",
+      "name": "Niki Shiina",
+      "unit": "crazyb",
+      "agency": null,
+      "image": "./images/niki.webp"
     },
      {
       "id": "nagisa",
