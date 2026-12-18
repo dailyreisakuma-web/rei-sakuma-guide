@@ -94,9 +94,20 @@ function renderStories() {
         : [story.unit || ""]),
       ...storyCharacters.map(character => character.unit || "")
     ].map(unit => unit.toLowerCase()).filter(Boolean);
-    const matchesUnit =
-      selectedUnits.length === 0 ||
-      selectedUnits.some(unit => storyUnits.includes(unit));
+const matchesUnit = 
+  selectedUnits.length === 0 ||
+  selectedUnits.every(unit => {
+    const unitMembers = [...charactersById.values()]
+    .filter(character =>
+      (character.unit || "").toLowerCase() === unit)
+    .map(character => character.id);
+    return unitMembers.every(id =>
+      (story.characters || []).includes(id)
+      );
+  }];
+
+
+    
     const matchesCharacters = selectedCharacters.every(id =>
       (story.characters || []).includes(id)
     );
