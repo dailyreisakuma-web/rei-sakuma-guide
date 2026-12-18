@@ -1,0 +1,207 @@
+
+{
+  "characters": [
+    {
+      "id": "rei",
+      "name": "Rei Sakuma",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/rei.png"
+    },
+    {
+      "id": "kaoru",
+      "name": "Kaoru Hakaze",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/kaoru.png"
+    },
+    {
+      "id": "koga",
+      "name": "Koga Oogami",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/koga.png"
+    },
+     {
+      "id": "adonis",
+      "name": "Adonis Otogari",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/adonis.png"
+    },
+      {
+      "id": "keito",
+      "name": "Keito Hasumi",
+      "unit": "akatsuki",
+      "agency": "rhythm-link",
+      "image": "./images/keito.webp"
+    },
+     {
+      "id": "kuro",
+      "name": "Kuro Kiryu",
+      "unit": "akatsuki",
+      "agency": "rhythm-link",
+      "image": "./images/kuro.webp"
+    },
+    {
+      "id": "souma",
+      "name": "Souma Kanzaki",
+      "unit": "akatsuki",
+      "agency": "rhythm-link",
+      "image": "./images/souma.webp"
+    },
+    {
+      "id": "chiaki",
+      "name": "Chiaki Morisawa",
+      "unit": "ryuseitai",
+      "agency": "rhythm-link",
+      "image": "./images/chiaki.webp"
+    },
+    
+     {
+      "id": "mayoi",
+      "name": "Mayoi Ayase",
+      "unit": "alkaloid",
+      "agency": null,
+      "image": "./images/mayoi.webp"
+    },
+     {
+      "id": "kohaku",
+      "name": "Kohaku Oukawa",
+      "unit": "crazyb",
+      "agency": null,
+      "image": "./images/kohaku.webp"
+    },
+     {
+      "id": "nagisa",
+      "name": "Nagisa Ran",
+      "unit": "eden",
+      "agency": null,
+      "image": "./images/nagisa.webp"
+    },
+     {
+      "id": "mika",
+      "name": "Mika Kagehira",
+      "unit": "valkyrie",
+      "agency": null,
+      "image": "./images/mika.webp"
+    },
+     {
+      "id": "ritsu",
+      "name": "Ritsu Sakuma",
+      "unit": "knights",
+      "agency": null,
+      "image": "./images/ritsu.webp"
+    },
+    {
+      "id": "madara",
+      "name": "Madara Mikejima",
+      "unit": "mam",
+      "agency": null,
+      "image": "./images/madara.webp"
+    }
+  ],
+
+  "stories": [
+    {
+      "id": "crossroad",
+      "title": "Crossroad",
+      "era": "es!",
+      "storyType": "event",
+       "storyTypeTitle": "Event",
+      "characters": [
+        "rei",
+        "keito",
+        "kaoru",
+        "kuro",
+        "koga",
+        "adonis",
+        "souma",
+        "chiaki"
+      ],
+      "season": "spring",
+      "importance": 5,
+      "summary": "La Mort follows the Sakuma Brothers as they take part in a film project alongside Nagisa, Mayoi, and Kohaku. Set in a snow-covered European-style village, the movie in production explores themes around mortality, friendship, and sacrifice. As the filming progresses, tension is raised by the complicated relationship between Rei and Ritsu, affecting the rest of the cast.",
+      "keyTakeaways": [
+        "first",
+        "second",
+        "third"
+      ],
+      "image": "./images/reicrossroadub.png",
+      "hoverImage": "./images/reicrossroadb.png",
+      "url": null
+    },
+    {
+      "id": "resurrection-sunday",
+      "title": "Resurrection Sunday",
+      "era": "es!",
+      "storyType": "event",
+      "storyTypeTitle": "Event",
+      "characters": [
+        "rei",
+        "keito",
+        "kaoru"
+      ],
+      "season": "spring",
+      "importance": 5,
+      "summary": "La Mort follows the Sakuma Brothers as they take part in a film project alongside Nagisa, Mayoi, and Kohaku. Set in a snow-covered European-style village, the movie in production explores themes around mortality, friendship, and sacrifice. As the filming progresses, tension is raised by the complicated relationship between Rei and Ritsu, affecting the rest of the cast.",
+      "translationUrl": null,
+      "reiPointersUrl": "rei-pointers/eg.html",
+      "translator": "insert",
+      "image": "./images/resurrectionreiub.png",
+      "hoverImage": "./images/resurrectionreib.png",
+      "url": null
+    },
+    {
+      "id": "learning-from-the-past",
+      "title": "Learning from the Past",
+      "era": "es!!",
+      "storyType": "event",
+       "storyTypeTitle": "Event",
+      "characters": [
+        "rei",
+        "kaoru",
+        "koga",
+         "adonis",
+        "keito",
+        "kuro",
+        "souma",
+        "madara"
+     
+      ],
+      "season": "spring",
+      "importance": 5,
+      "summary": "La Mort follows the Sakuma Brothers as they take part in a film project alongside Nagisa, Mayoi, and Kohaku. Set in a snow-covered European-style village, the movie in production explores themes around mortality, friendship, and sacrifice. As the filming progresses, tension is raised by the complicated relationship between Rei and Ritsu, affecting the rest of the cast.",
+      "keyTakeaways": [
+        "first",
+        "second",
+        "third"
+      ],
+      "image": "./images/successionreiub.png",
+      "hoverImage": "./images/successionreib.png",
+      "url": null
+    },
+     {
+      "id": "black-snow",
+      "title": "Black Snow",
+      "era": "es!!",
+      "storyType": "event",
+       "storyTypeTitle": "Event",
+       "reiPointers": "<div class=\"pointer-section\"><h3>meow</h3><p>interestsint meow</p></div><div class=\"pointer-section\"><h3>meow two</h3><p>yess very good</p></div>",
+      "characters": [
+        "rei",
+        "ritsu",
+        "nagisa",
+        "kohaku",
+        "mayoi",
+        "mika"
+      ],
+      "season": "winter",
+      "importance": 2,
+      "summary": "La Mort follows the Sakuma Brothers as they take part in a film project alongside Nagisa, Mayoi, and Kohaku. Set in a snow-covered European-style village, the movie in production explores themes around mortality, friendship, and sacrifice. As the filming progresses, tension is raised by the complicated relationship between Rei and Ritsu, affecting the rest of the cast.",
+      "image": "./images/lamortub.png",
+      "hoverImage": "./images/lamortb.png",
+      "url": null
+    }
+  ]
+}
