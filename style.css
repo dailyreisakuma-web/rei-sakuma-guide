@@ -1053,6 +1053,9 @@ margin-bottom: 7px;
     grid-template-rows: repeat(2, auto);
     grid-auto-columns: max-content;
     gap: 10px;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden
     
   }
 .character-filter-grid > * {
