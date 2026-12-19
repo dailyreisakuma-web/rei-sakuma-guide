@@ -1043,3 +1043,21 @@ margin-bottom: 7px;
 
   }
 }
+
+@media (max-width: 770px) {
+  .character-filter-grid {
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(2, auto);
+    grid-auto-columns: max-content;
+    gap: 10px;
+    
+  }
+.character-filter-grid > * {
+  min-width: 0;
+}
+}
+
+  
