@@ -13,6 +13,7 @@ const unitNames = {
     crazyb: "Crazy:B",
     knights: "Knights",
     switch: "Switch",
+    specialpri: "Speacial For Princess!",
     other: "Other"
 };
 
