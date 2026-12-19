@@ -249,6 +249,20 @@ function createStoryCard(story, charactersById) {
 
   imageWrapper.appendChild(imageStick);
   card.appendChild(imageWrapper);
+    if (story.hoverImage) {
+        imageWrapper.setAttribute("role", "button");
+        imageWrapper.setAttribute("tabindex", "0");
+        function toggleArtwork() {
+            imageWrapper.classList.toggle("is-bloomed");
+        }
+         imageWrapper.addEventListener("click", toggleArtwork);
+    imageWrapper.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleArtwork();
+      }
+    });
+  }
 /* testing css
   if (story.hoverImage && window.matchMedia("(hover: none), (pointer: coarse)"
                                             ).matches){
