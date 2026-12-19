@@ -219,6 +219,21 @@
       "agency": null,
       "image": "./images/shu.webp"
     },
+       {
+      "id": "hinata",
+      "name": "Hinata Aoi",
+      "unit": "2wink",
+      "agency": null,
+      "image": "./images/hinata.webp"
+    },
+     {
+      "id": "yuuta",
+      "name": "Yuuta Aoi",
+      "unit": "2wink",
+      "agency": null,
+      "image": "./images/yuuta.webp"
+    },
+    
     {
       "id": "keito",
       "name": "Keito Hasumi",
@@ -241,6 +256,62 @@
       "image": "./images/souma.webp"
     },
      {
+      "id": "tomoya",
+      "name": "Tomoya Mashiro",
+      "unit": "rabits",
+      "agency": "rhythm-link",
+      "image": "./images/tomoya.webp"
+    },
+    {
+      "id": "nazuna",
+      "name": "Nazuna Nito",
+      "unit": "rabits",
+      "agency": "rhythm-link",
+      "image": "./images/Nazuna.webp"
+    },
+    {
+      "id": "hajime",
+      "name": "Hajime Shino",
+      "unit": "rabits",
+      "agency": "rhythm-link",
+      "image": "./images/hajime.webp"
+    },
+    {
+      "id": "mitsuru",
+      "name": "Mitsuru Tenma",
+      "unit": "rabits",
+      "agency": "rhythm-link",
+      "image": "./images/mitsuru.webp"
+    },
+    {
+      "id": "juis",
+      "name": "Juis Kojika",
+      "unit": "mellow-dear-us",
+      "agency": "rhythm-link",
+      "image": "./images/juis.webp"
+    },
+    {
+      "id": "nozomi",
+      "name": "Nozomi Madoka",
+      "unit": "mellow-dear-us",
+      "agency": "rhythm-link",
+      "image": "./images/nozomi.webp"
+    },
+    {
+      "id": "mashu",
+      "name": "Mashu Kuon",
+      "unit": "mellow-dear-us",
+      "agency": "rhythm-link",
+      "image": "./images/mashu.webp"
+    },
+    {
+      "id": "chitose",
+      "name": "Chitose Tsuzura",
+      "unit": "mellow-dear-us",
+      "agency": "rhythm-link",
+      "image": "./images/chitose.webp"
+    },
+     {
       "id": "ritsu",
       "name": "Ritsu Sakuma",
       "unit": "knights",
@@ -259,7 +330,7 @@
       "name": "Leo Tsukinaga",
       "unit": "knights",
       "agency": null,
-      "image": "./images/Leo.webp"
+      "image": "./images/leo.webp"
     },
      {
       "id": "arashi",
@@ -274,6 +345,27 @@
       "unit": "knights",
       "agency": null,
       "image": "./images/izumi.webp"
+    },
+     {
+      "id": "natsume",
+      "name": "Natsume Sakasaki",
+      "unit": "switch",
+      "agency": null,
+      "image": "./images/natsume.webp"
+    },
+     {
+      "id": "tsumugi",
+      "name": "Tsumugi Aoba",
+      "unit": "switch",
+      "agency": null,
+      "image": "./images/tsumugi.webp"
+    },
+     {
+      "id": "sora",
+      "name": "Sora Harukawa",
+      "unit": "switch",
+      "agency": null,
+      "image": "./images/sora.webp"
     },
     {
       "id": "madara",
