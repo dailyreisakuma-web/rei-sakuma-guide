@@ -126,12 +126,7 @@ function renderStories() {
     const matchesType =
       selectedTypes.length === 0 ||
       selectedTypes.includes((story.storyType || "").toLowerCase());
-    const storyUnits = [
-      ...(Array.isArray(story.unit)
-        ? story.unit
-        : [story.unit || ""]),
-      ...storyCharacters.map(character => character.unit || "")
-    ].map(unit => unit.toLowerCase()).filter(Boolean);
+    
 const matchesUnit = 
   selectedUnits.length === 0 ||
   selectedUnits.every(unit => {
@@ -393,6 +388,8 @@ async function loadStories() {
         character
       ])
     );
+
+      populateUnitFilters();
 
     renderStories();
 
