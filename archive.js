@@ -249,7 +249,7 @@ function createStoryCard(story, charactersById) {
 
   imageWrapper.appendChild(imageStick);
   card.appendChild(imageWrapper);
-
+/* testing css
   if (story.hoverImage && window.matchMedia("(hover: none), (pointer: coarse)"
                                             ).matches){
     imageWrapper.setAttribute("role", "button");
@@ -281,6 +281,7 @@ function createStoryCard(story, charactersById) {
       }
     });
   }
+  */
         
 
   const content = createElement("div", "story-content");
