@@ -14,6 +14,7 @@ const unitNames = {
     knights: "Knights",
     switch: "Switch",
     specialpri: "Special For Princess!",
+    mam: "MaM",
     other: "Other"
 };
 
