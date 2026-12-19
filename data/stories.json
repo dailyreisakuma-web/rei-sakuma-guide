@@ -149,11 +149,39 @@
       "image": "./images/nagisa.webp"
     },
      {
+      "id": "hiyori",
+      "name": "Hiyori Tomoe",
+      "unit": "eden",
+      "agency": null,
+      "image": "./images/hiyori.webp"
+    },
+     {
+      "id": "ibara",
+      "name": "Ibara Saegusa",
+      "unit": "eden",
+      "agency": null,
+      "image": "./images/ibara.webp"
+    },
+     {
+      "id": "jun",
+      "name": "Jun Sazanami",
+      "unit": "eden",
+      "agency": null,
+      "image": "./images/jun.webp"
+    },
+     {
       "id": "mika",
       "name": "Mika Kagehira",
       "unit": "valkyrie",
       "agency": null,
       "image": "./images/mika.webp"
+    },
+       {
+      "id": "shu",
+      "name": "Shu Itsuki",
+      "unit": "valkyrie",
+      "agency": null,
+      "image": "./images/shu.webp"
     },
      {
       "id": "ritsu",
@@ -161,6 +189,34 @@
       "unit": "knights",
       "agency": null,
       "image": "./images/ritsu.webp"
+    },
+     {
+      "id": "tsukasa",
+      "name": "Tsukasa Suou",
+      "unit": "knights",
+      "agency": null,
+      "image": "./images/tsukasa.webp"
+    },
+     {
+      "id": "leo",
+      "name": "Leo Tsukinaga",
+      "unit": "knights",
+      "agency": null,
+      "image": "./images/Leo.webp"
+    },
+     {
+      "id": "arashi",
+      "name": "Arashi Narukami",
+      "unit": "knights",
+      "agency": null,
+      "image": "./images/arashi.webp"
+    },
+     {
+      "id": "izumi",
+      "name": "Izumi Sena",
+      "unit": "knights",
+      "agency": null,
+      "image": "./images/izumi.webp"
     },
     {
       "id": "madara",
