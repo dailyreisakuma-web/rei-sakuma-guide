@@ -57,21 +57,37 @@ function populateCharacterFilters(characters) {
 
 }
 
-units.forEach(unit => {
-    const label = createElement("label", "filter-chip");
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-    checkbox.name = "unit";
-    checkbox.value = unit;
-    const span = createElement(
-        "span",
-        "",
-        unitNames[unit] || unit
-        );
-    label.appendChild(checkbox);
-    label.appendChild(span);
-    container.appendChild(label);
-});
+function populateUnitFilters() {
+    const container = document.getElementById("unit-filter-chips");
+    if (!container) return;
+    container.replaceChildren();
+    const units = [...new Set(
+        [...charactersById.values()]
+        .map(character => character.unit)
+        .filter(Boolean)
+        )];
+    const unitOrder = Object.keys(unitnames);
+    unit.sort((a, b) => {
+        const indexA = unitOrder.indexOf(a);
+        const indexB = unitOrder.indexOf(b);
+        return (indexA === -1 ? Infinity : indexA) -
+            (indexB === -1 ? Infinity : indexB);
+    });
+    units.forEach(unit => {
+        const label = createElement("label", "filter-chips");
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.name = "unit";
+        checkbox.value = unit;
+        const span = createElement(
+            "span",
+            "",
+            unitNames[unit] || unit
+            );
+        label.appendChild(checkbox);
+        label.appendChild(span);
+        container.appendChild(label);
+    });
 }
 
 
