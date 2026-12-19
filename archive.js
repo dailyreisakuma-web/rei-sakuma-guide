@@ -66,15 +66,15 @@ function populateUnitFilters() {
         .map(character => character.unit)
         .filter(Boolean)
         )];
-    const unitOrder = Object.keys(unitnames);
-    unit.sort((a, b) => {
+    const unitOrder = Object.keys(unitNames);
+    units.sort((a, b) => {
         const indexA = unitOrder.indexOf(a);
         const indexB = unitOrder.indexOf(b);
         return (indexA === -1 ? Infinity : indexA) -
             (indexB === -1 ? Infinity : indexB);
     });
     units.forEach(unit => {
-        const label = createElement("label", "filter-chips");
+        const label = createElement("label", "filter-chip");
         const checkbox = document.createElement("input");
         checkbox.type = "checkbox";
         checkbox.name = "unit";
