@@ -56,6 +56,25 @@ function populateCharacterFilters(characters) {
   });
 
 }
+
+units.forEach(unit => {
+    const label = createElement("label", "filter-chip");
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.name = "unit";
+    checkbox.value = unit;
+    const span = createElement(
+        "span",
+        "",
+        unitNames[unit] || unit
+        );
+    label.appendChild(checkbox);
+    label.appendChild(span);
+    container.appendChild(label);
+});
+}
+
+
 function renderStories() {
   const grid = document.getElementById("story-grid");
 
