@@ -29,6 +29,34 @@
       "agency": "rhythm-link",
       "image": "./images/adonis.png"
     },
+     {
+      "id": "eichi",
+      "name": "Eichi Tenshouin",
+      "unit": "fine",
+      "agency": null,
+      "image": "./images/eichi.webp"
+    },
+    {
+      "id": "tori",
+      "name": "Tori Himemiya",
+      "unit": "fine",
+      "agency": null,
+      "image": "./images/tori.webp"
+    },
+    {
+      "id": "wataru",
+      "name": "Wataru Hibiki",
+      "unit": "fine",
+      "agency": null,
+      "image": "./images/wataru.webp"
+    },
+    {
+      "id": "yuzuru",
+      "name": "Yuzuru Fushimi",
+      "unit": "fine",
+      "agency": null,
+      "image": "./images/yuzuru.webp"
+    },
       {
       "id": "keito",
       "name": "Keito Hasumi",
