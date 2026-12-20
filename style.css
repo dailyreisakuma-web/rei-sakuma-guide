@@ -248,8 +248,8 @@ font-size: 18px;
 }
 .story-storyTypeTitle {
       color: #000000;
-            font-size: 10px;
-      margin: -2px 0 4px;
+            font-size: 12px;
+      margin: -2px 0 2px;
       letter-spacing: 1px;
       font-weight: bold;
 }
@@ -302,21 +302,21 @@ overflow-wrap: break-word;
 
 .story-stars {
       color: #47266E;
-            font-size: 16px;
+            font-size: 22px;
       letter-spacing: 2px;
-      margin: 0 0 10px
+      margin: 0 0 4px
 }
 
 .story-characters {
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      margin: 8px 0
+      margin: 4px 0
 }
 
 .story-characters img {
-      width: 27px;
-      height: 27px;
+      width: 30px;
+      height: 30px;
       object-fit: cover;
       border-radius: 50%
      
@@ -1123,10 +1123,10 @@ margin-bottom: 7px;
 --card-bg: #303030;
 --panel-bg: #30263a;
 --filter-bg: #3b2d47;
---header-bg: #30203e;
+--header-bg: #47266E;
 --main-text: #e9dff0;
 --heading-text: #e9d8f0;
---muted-text: #bba9c5;
+--muted-text: #d9d1dd;
 --secondary-text: #d5b9df;
 --accent: #b58acb;
 --accent-light: #d5b9df;
@@ -1145,7 +1145,7 @@ color: var(--main-text);
   background-color: var(--header-bg);
 }
 :root[data-theme="dark"] .nav-link {
-  background-color: #493258;
+  background-color: #47266E;
   color: #f0e7f4;
   outline-color: var(--border);
   box-shadow: 0 0 10px #17101d;
@@ -1153,7 +1153,7 @@ color: var(--main-text);
 :root[data-theme="dark"] .nav-link:hover,
 :root[data-theme="dark"] .nav-link.active {
   background-color: #47266E;
-  box-shadow: 0 0 10px #765a88;
+  box-shadow: 0 0 5px #765a88;
 }
 :root[data-theme="dark"] .theme-toggle {
   color: #f0e74f;
@@ -1196,7 +1196,7 @@ color: var(--main-text);
 }
 :root[data-theme="dark"] .story-title {
 
-  color: #47266E
+  color: #8B65A4
 }
 :root[data-theme="dark"] .story-storyTypeTitle {
 
@@ -1215,3 +1215,67 @@ color: var(--main-text);
 :root[data-theme="dark"] .story-summary b {
   color: var(--secondary-text);
 }
+:root[data-theme="dark"] .story-facts {
+  color: var(--main-text);
+}
+
+:root[data-theme="dark"] .story-facts::before {
+  background-color: var(--border);
+}
+
+:root[data-theme="dark"] .story-facts ul,
+:root[data-theme="dark"] .story-facts li {
+  color: var(--main-text);
+}
+:root[data-theme="dark"] .rei-pointers-dropdown {
+  color: var(--main-text);
+  background-color: #47266E;
+}
+:root[data-theme="dark"] .rei-pointers-info {
+  color: var(--main-text);
+}
+:root[data-theme="dark"] .pointer-section h3 {
+  color: var(--heading-text);
+}
+:root[data-theme="dark"] .pointer-section p {
+
+  color: var(--muted-text);
+}
+:root[data-theme="dark"] .guide-control-panel {
+  background-color: #47266E;
+  border-color: var(--border);
+}
+:root[data-theme="dark"] .guide-search,
+:root[data-theme="dark"] .guide-search label {
+  color: var(--heading-text);
+}
+:root[data-theme="dark"] .guide-search input {
+
+  background-color: var(--input-bg);
+  color: var(--input-text);
+  border-color: var(--border);
+}
+:root[data-theme="dark"] .guide-search input::placeholder {
+  color: #a997b3
+}
+:root[data-theme="dark"] .guide-search input:focus {
+  outline-color: var(--accent);
+}
+:root[data-theme="dark"] .guide-filter-heading button {
+  color: var(--secondary-text);
+}
+:root[data-theme="dark"] .guide-filter-heading h4 {
+  color: var(--heading-text);
+}
+:root[data-theme="dark"] .guide-filter-section {
+  background-color: var(--filter-bg);
+  border-color: var(--border);
+}
+:root[data-theme="dark"] .guide-filter-section legend {
+  color: var(--heading-text);
+}
+:root[data-theme="dark"] .filter-chip > span {
+  color: var(--main-text);
+  border-color: var(--border);
+}
+
