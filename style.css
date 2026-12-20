@@ -1115,12 +1115,12 @@ margin-bottom: 7px;
 .character-filter-grid > * {
   min-width: 0;
 }
-}
+}}
 
 /*dark mode*/
 :root[data-theme="dark"] {
---page-bg: #211b27;
---card-bg: #2b2332;
+--page-bg: #303030;
+--card-bg: #303030;
 --panel-bg: #30263a;
 --filter-bg: #3b2d47;
 --header-bg: #30203e;
@@ -1169,4 +1169,49 @@ color: var(--main-text);
 :root[data-theme="dark"] .scale-heading {
   color: var(--heading-text)
 }
+:root[data-theme="dark"] .scale-stars {
+  color: var(--heading-text);
+}
+:root[data-theme="dark"] .scale-name {
+  color: #f0e7f4;
+}
+:root[data-theme="dark"] .scale-footer {
+  color: var(--muted-text);
+}
+:root[data-theme="dark"] .section-divider {
+  background-color: var(--divider);
+}
+:root[data-theme="dark"] .list-heading {
+  color: var(--heading-text)
+
+}
+:root[data-theme="dark"] .story-result-count {
+  color: var(--muted-text);
+}
   
+:root[data-theme="dark"] .story-card {
+  background-color: var(--card-bg);
+  border-color: var(--border);
+  outline-color: var(--border);
+}
+:root[data-theme="dark"] .story-title {
+
+  color: #47266E
+}
+:root[data-theme="dark"] .story-storyTypeTitle {
+
+  color: var(--secondary-text)
+}
+:root[data-theme="dark"] .story-stars {
+  color: #47266E
+}
+:root[data-theme="dark"] .story-summary {
+  color: var(--main-text);
+}
+:root[data-theme="dark"] .story-summary p {
+  color: var(--muted-text);
+}
+
+:root[data-theme="dark"] .story-summary b {
+  color: var(--secondary-text);
+}
