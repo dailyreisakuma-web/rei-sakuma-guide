@@ -266,17 +266,21 @@ font-size: 18px;
 
 .story-card {
 background-color: #f6f6f6;
-      border: 1px solid #8B65A4;
+      border: 2px solid #8B65A4;
+outline: 1px solid #8B65A4;
+
       border-radius: 8px;
          display: grid;
        grid-template-columns: 43% minmax(0,1fr);
       grid-template-rows: auto;
        gap: 0;
         min-width: 0;
-  overflow: hidden;
+
             box-sizing: border-box;
       padding: 0;
-      outline-style: solid
+  
+      position: relative;
+     
 
 }
 .story-content {
@@ -393,6 +397,8 @@ font-size: 10px;
   display: none;
 }
 
+
+ 
 .story-card > .card-pair-wrapper {
   grid-column: 1;
   grid-row: 1 / 3;
@@ -479,21 +485,61 @@ font-size: 10px;
 }
 .rei-pointers-dropdown[hidden] {
   display: none;
-  margin: 12px;
   
 }
+.story-card-wrapper {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: start;
+}
+
+.story-card-wrapper > .rei-pointers-dropdown {
+  width: 100%;
+  margin: 0;
+  padding: 0px;
+  box-sizing: border-box;
+  color: #47266E;
+  font-size: 14px;
+  background-color: #f6f6f6;
+  border: 2px solid #8B65A4;
+outline: 1px solid #8B65A4;
+outline-offset: 0px;
+  
+  border-radius: 8px;
+ 
+ 
+}
+
+
+     
+      
+      
+
 .story-card > .rei-pointers-dropdown {
+  position: static;
+  top: calc(100% + 12px);
+  width: calc(100% - 24px);
+
   grid-column: 1 / -1;
   width: calc(100% - 40px);
-  margin: 10px 20px 16px;
+  margin: 12px;
   padding: 16px;
-  box-sizing: border-box
+  box-sizing: border-box;
+  background-color: #f6f6f6;
+  border-radius: 1px solid #bc9ec1;
+  box-shadow: 0 4px;
+  
 }
 .pointer-section h3 {
   font: inherit;
   font-size: 16px;
   color: #47266e;
     margin: 0 0 5px;
+    padding-left: 12px;
+    padding-top: 6px;
   
 }
 
@@ -502,6 +548,8 @@ font-size: 10px;
   font-size: 12px;
   color: #60447d;
   margin: 0;
+  padding-left: 12px;
+
  
 
 }
@@ -762,7 +810,7 @@ margin-bottom: 7px;
   }
   .card-pair-stick img {
   object-fit: cover;
-    object-position: 62% 38%
+    object-position: var(--tablet-position, 50% 50%);
 }
   .guide-controls {
     width: calc(100% - 30px)
@@ -788,6 +836,9 @@ margin-bottom: 7px;
   grid-template-rows: auto;
   gap: 0;
   padding: 0;
+}
+.card-pair-stick img {
+  object-position: var(--mobile-position, 50% 50%);
 }
 
 .guide-control-panel {
@@ -898,6 +949,7 @@ margin-bottom: 7px;
 
   .card-pair-stick {
     aspect-ratio: 3 / 4;
+    object-position: 50% 35%;
   }
 
   .story-content {
@@ -910,10 +962,7 @@ margin-bottom: 7px;
     line-height: 1.3;
   }
 
-  .story-japanese-title {
-    font-size: 9px;
-    letter-spacing: 0;
-  }
+
 
   .story-stars {
     font-size: 13px;
@@ -1016,7 +1065,11 @@ margin-bottom: 7px;
         border-radius: 50%
         
   }
+  .story-card-wrapper {
+  width: 100%;
+  min-width: 0;
 }
+
 /*touch screen interactions*/
 @media (hover: none), (pointer: coarse) {
   .card-pair-wrapper {
@@ -1064,4 +1117,56 @@ margin-bottom: 7px;
 }
 }
 
+/*dark mode*/
+:root[data-theme="dark"] {
+--page-bg: #211b27;
+--card-bg: #2b2332;
+--panel-bg: #30263a;
+--filter-bg: #3b2d47;
+--header-bg: #30203e;
+--main-text: #e9dff0;
+--heading-text: #e9d8f0;
+--muted-text: #bba9c5;
+--secondary-text: #d5b9df;
+--accent: #b58acb;
+--accent-light: #d5b9df;
+--border: #765a88;
+--divider: #765a88;
+--input-bg: #382e40;
+--input-text: #f0e7f4;
+}
+
+:root[data-theme="dark"] body {
+background-color: var(--page-bg);
+color: var(--main-text);
+
+}
+:root[data-theme="dark"] header {
+  background-color: var(--header-bg);
+}
+:root[data-theme="dark"] .nav-link {
+  background-color: #493258;
+  color: #f0e7f4;
+  outline-color: var(--border);
+  box-shadow: 0 0 10px #17101d;
+}
+:root[data-theme="dark"] .nav-link:hover,
+:root[data-theme="dark"] .nav-link.active {
+  background-color: #47266E;
+  box-shadow: 0 0 10px #765a88;
+}
+:root[data-theme="dark"] .theme-toggle {
+  color: #f0e74f;
+  border-color: var(--accent);
+}
+:root[data-theme="dark"] .intro-description {
+  color: var(--main-text);
+}
+:root[data-theme="dark"] .importance-scale {
+  background-color: #47266E;
+}
+
+:root[data-theme="dark"] .scale-heading {
+  color: var(--heading-text)
+}
   

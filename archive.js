@@ -230,6 +230,18 @@ function createStoryCard(story, charactersById) {
   unbloomedImage.src = story.image;
   unbloomedImage.alt = story.title + " unbloomed artwork";
   unbloomedImage.loading = "lazy";
+const imagePosition = story.imagePosition || {};
+unbloomedImage.style.objectPosition =
+imagePosition.desktop || "50% 50%";
+ unbloomedImage.style.setProperty(
+        "--tablet-position",
+        imagePosition.tablet || imagePosition.desktop || "50% 50%"
+      );
+       unbloomedImage.style.setProperty(
+        "--mobile-position",
+        imagePosition.mobile || imagePosition.desktop || "50% 50%"
+      );
+
   unbloomed.appendChild(unbloomedImage);
   imageStick.appendChild(unbloomed);
   if (story.hoverImage) {
@@ -242,10 +254,20 @@ function createStoryCard(story, charactersById) {
     bloomedImage.src = story.hoverImage;
     bloomedImage.alt = story.title + " bloomed artwork";
     bloomedImage.loading = "lazy";
-
-    bloomed.appendChild(bloomedImage);
-    imageStick.appendChild(bloomed);
-  }
+     const hoverPosition = story.hoverImagePosition || imagePosition;
+  bloomedImage.style.objectPosition =
+    hoverPosition.desktop || "50% 50%";
+  bloomedImage.style.setProperty(
+    "--tablet-position",
+    hoverPosition.tablet || hoverPosition.desktop || "50% 50%"
+  );
+  bloomedImage.style.setProperty(
+    "--mobile-position",
+    hoverPosition.mobile || hoverPosition.desktop || "50% 50%"
+  );
+  bloomed.appendChild(bloomedImage);
+  imageStick.appendChild(bloomed);
+}
 
   imageWrapper.appendChild(imageStick);
   card.appendChild(imageWrapper);
@@ -392,9 +414,11 @@ content.appendChild(
   links.appendChild(pointersButton);
 
   card.appendChild(links);
-  card.appendChild(pointersDropdown);
-
-  return card;
+  const storyWrapper = createElement("div", "story-card-wrapper");
+  storyWrapper.appendChild(card);
+  storyWrapper.appendChild(pointersDropdown);
+return storyWrapper;
+  
 }
 async function loadStories() {
   const grid = document.getElementById("story-grid");

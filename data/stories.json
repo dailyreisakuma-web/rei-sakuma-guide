@@ -430,6 +430,7 @@
       "era": "es!",
       "storyType": "event",
        "storyTypeTitle": "Event",
+       "reiPointers": "<div class=\"pointer-section\"><h3>meow</h3><p>interestsint meow</p></div><div class=\"pointer-section\"><h3>meow two</h3><p>yess very good</p></div>",
       "characters": [
         "rei",
         "keito",
@@ -458,6 +459,7 @@
       "era": "es!",
       "storyType": "event",
       "storyTypeTitle": "Event",
+      "reiPointers": "<div class=\"pointer-section\"><h3>meow</h3><p>interestsint meow</p></div><div class=\"pointer-section\"><h3>meow two</h3><p>yess very good</p></div>",
       "characters": [
         "rei",
         "keito",
@@ -479,6 +481,7 @@
       "era": "es!!",
       "storyType": "event",
        "storyTypeTitle": "Event",
+       "reiPointers": "<div class=\"pointer-section\"><h3>meow</h3><p>interestsint meow</p></div><div class=\"pointer-section\"><h3>meow two</h3><p>yess very good</p></div>",
       "characters": [
         "rei",
         "kaoru",
@@ -522,6 +525,11 @@
       "summary": "La Mort follows the Sakuma Brothers as they take part in a film project alongside Nagisa, Mayoi, and Kohaku. Set in a snow-covered European-style village, the movie in production explores themes around mortality, friendship, and sacrifice. As the filming progresses, tension is raised by the complicated relationship between Rei and Ritsu, affecting the rest of the cast.",
       "image": "./images/lamortub.png",
       "hoverImage": "./images/lamortb.png",
+      "imagePosition": {
+        "desktop": "50% 50%",
+        "mobile": "20% 80%",
+        "tablet": "50% 50%"
+      },
       "url": null
     }
   ]
