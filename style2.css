@@ -1,3 +1,60 @@
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+/* Full-screen sections */
+section {
+   width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    box-sizing: border-box;
+        scroll-snap-align: start;
+}
+
+/* Individual section backgrounds */
+#home {
+    background: #4b2eb5;
+    color: white;
+}
+
+
+
+#projects {
+    background:  #8B65A4;
+    color: #18283c;
+}
+
+/* Scroll buttons */
+.scroll-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: 1px solid currentColor;
+    border-radius: 25px;
+    color: inherit;
+    text-decoration: none;
+    transition: background 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.scroll-button:hover {
+    transform: translateY(4px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+
+
 /* general page styling */
 
 html {
