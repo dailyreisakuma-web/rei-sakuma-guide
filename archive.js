@@ -401,7 +401,7 @@ content.appendChild(
   pointersDropdown.appendChild(pointersInfo);
   pointersButton.addEventListener("click", () => {
     const isOpen = pointersDropdown.hidden;
-    pointersDropdown.hidden = !isOpen;
+   pointersDropdown.hidden = !isOpen;
     pointersButton.textContent = isOpen
     ? "Rei Pointers ︿"
       : "Rei Pointers ﹀";
