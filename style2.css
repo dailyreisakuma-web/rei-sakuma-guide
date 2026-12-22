@@ -17,19 +17,20 @@ section {
     text-align: center;
     padding: 40px;
     box-sizing: border-box;
+      scroll-snap-align: start;
         
 }
 
 /* Individual section backgrounds */
 #home {
-    background: #4b2eb5;
+    background: #f6f6f6;
     color: rgb(0, 0, 0);
 }
 
 
 
 #projects {
-    background:  #8B65A4;
+    background:  #f6f6f6;
     color: #18283c;
 }
 
@@ -61,15 +62,6 @@ html {
   scroll-behavior: smooth;
 }
 
-
-p.main-title {
-    font-size: 35px;
-    color: #47266E;
-    text-align: center;
-    
-
-}
-
 h1 {
       color: #EBFCFB;
   font-size: 18px;
@@ -97,15 +89,7 @@ body {
 }
 
 /* header logo nav */
-header {
-           background-color: #47266E;
-  margin: 0;
-  padding: 30px;
-      position: relative;
-      
-    
-      
-}
+
 .logo {
       width: 90%;
       max-width: 75px;
@@ -121,7 +105,6 @@ header {
       object-fit: contain
 }
 
-
 .guide-nav {
       align-items: center;
      
@@ -135,7 +118,6 @@ header {
       max-width: 1100px;
     
 }
-
 .nav-link {
       align-items: center;
       gap: 8px;
@@ -157,41 +139,14 @@ header {
        width: 25px;
        height: 25px
 }
-
 .guide-nav .nav-link:hover,
 .guide-nav .nav-link.active {
       background: #47266e;
-      box-shadow: 0 0 10px #8B65A4
+      box-shadow: 0 0 10px #dccae8
+      
     
 
 }
-.guide-search input::placeholder {
-    color: #ffffff;
-}
-
-.theme-toggle {
-  position: absolute;
-  top: 10px;
-  right: 16px;
-  width: 36px;
-  height: 36px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  background: transparent;
-  border: 1px solid #DCCAE8;
-  border-radius: 50%;
-  color: #EBFCFB;
-  font-family: inherit;
-  font-size: 20px;
-
-  cursor: pointer;
-  z-index: 10
-}
-
-/*
 .nav-divider {
       display: none}
 .theme-toggle {
@@ -226,11 +181,22 @@ header {
 }
 /*intro and importance scale*/
 
+.intro-title {
+        background-color: #47266E;
+      margin: 30px 0 0 150px;
+  text-align: left;
+  font-size: 10px;
+  width: 180px;
+  border-radius: 10px;
+        padding: 5px;
+  font-weight: bold;
+  letter-spacing: 1px
+}
 
 .intro-description {
   text-align: center;
   font-size: 13px;
-  color: #100320;
+  color: #47266E;
       font-weight: bold;
   letter-spacing: 1px;
       max-width: 650px;
@@ -239,15 +205,15 @@ header {
       line-height: 1.6;
       box-sizing: border-box;
       padding-bottom: 3px;
-      
+      padding-top: 12px
       
 }
 
 .importance-scale {
         background-color: #47266E;
-  margin: 15px auto;
+  margin: 30px auto;
         padding: 20px 12px;
-  max-width: 850px;
+  max-width: 700px;
   border-radius: 8px;
   text-align: center;
   box-sizing: border-box;
@@ -255,9 +221,9 @@ header {
 
 .scale-heading {
             color: #EBFCFB;
-        font-size: 16px;
-  letter-spacing: 1px;
-  margin: 0 0 10px;
+        font-size: 14px;
+  letter-spacing: 4px;
+  margin: 0 0 22px;
 }
 
 .scale-items {
@@ -278,38 +244,25 @@ header {
 color: #ffffff;
   font-size: 26px;
   letter-spacing: 4px;
-  margin: 1px 1px 6px;
+  margin: 0 0 6px;
       height: 22px;
       display: flex;
       justify-content: center;
-      align-items: center;
-      padding-bottom: 4px;
-      padding-left: 2px;
-      padding-right: 2px;
-    
-      outline: solid #ffffff;
-      outline-width: 0.5px;
-      outline-offset: 2px;
-      border-radius: 5px;
-     
-      
+      align-items: center
 }
 .scale-name {
   color: #DCCAE8;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: bold;
   letter-spacing: 1px;
-  margin: 0;
-  padding-top: 6px;
-  padding-bottom: 6px;
+  margin: 0
 }
 
 .scale-footer {
-        color: #e2d5f4;
-      font-size: 12px;
-      margin-top: 8px;
-      letter-spacing: 1px;
-      padding-bottom: 15px;
+        color: #BC9EC1;
+      font-size: 10px;
+      margin-top: 22px;
+      letter-spacing: 1px
 }
 .section-divider {
 border: none;
@@ -666,7 +619,7 @@ outline-offset: 0px;
       width: 100%;
       margin: 25px auto 30px;
       box-sizing: border-box;
-      max-width: 600px;
+      max-width: 850px
 }
 .guide-filter-grid {
   display: grid;
@@ -675,7 +628,6 @@ outline-offset: 0px;
 }
 .guide-control-panel {
       background-color: #47266e;
-      
       border: 1px solid #dccae8;
       border-radius: 8px;
       padding: 16px;
@@ -698,9 +650,8 @@ margin-bottom: 7px;
       display: block
 }
 .guide-search input {
-      
-      color: #ffffff;
-      background: #47266E;
+      color: #47266e;
+      background: #ffffff;
       font-family: inherit;
       font-size: 12px;
       width: 100%;
@@ -713,6 +664,170 @@ margin-bottom: 7px;
       outline: 2px solid #BC9EC1
 }
 
+.guide-filter-panel {
+      background: transparent;
+      border: none;
+      border-radius: 0px;
+  padding: 0px;
+      margin: 0;
+      font-weight: bold
+}
+.guide-filter-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px
+}
+.guide-filter-heading h4 {
+      color: #ebfcfb;
+      font-size: 16px;
+      letter-spacing: 2px;
+      margin: 0;
+      font-weight: bold
+}
+.guide-filter-heading button {
+      border: none;
+      background: transparent;
+      color: #dccae8;
+      font-family: inherit;
+      font-size: 9px;
+      letter-spacing: 1px;
+      cursor: pointer
+}
+
+.guide-filter-section {
+      background-color: #60447D;
+      min-width: 0;
+      margin: 0;
+      padding: 10px;
+      border: 1px solid #8b6ca3;
+      border-radius: 6px
+}
+.guide-filter-section legend {
+      color: #dccae8;
+       font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      padding: 0 5px
+}
+
+.filter-chips {
+      display: flex; 
+      flex-wrap: wrap;
+      gap: 6px
+}
+.filter-chip {
+      position: relative;
+      display: inline-flex;
+      cursor: pointer
+}
+
+
+
+
+.filter-chip input,
+.character-chip input {
+      width: 1px;
+      height: 1px;
+      position: absolute;
+      opacity: 0
+}
+.filter-chip > span {
+      color: #EBFCFB;
+      background: transparent;
+      font-size: 10px;
+      font-weight: bold;
+      transition: 0.2s ease;
+      display: block;
+      padding: 7px 10px;
+      border: 1px solid #bc9ec1;
+      border-radius: 4px
+}
+
+.filter-chip input:checked + span {
+      color: #47266E;
+      background: #dccae8;
+      border-color: #ebfcfb;
+      box-shadow: inset 0 0 0 1px #47266e
+}
+.filter-chip input:focus-visible + span {
+      outline: 2px solid #ebfcf8;
+      outline-offset: 2px
+}
+
+.character-filter-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 1px 2px
+}
+.character-chip {
+      position: relative;
+      display: inline-block;
+      width: auto;
+      min-width: 0;
+      cursor: pointer
+}
+.character-chip-content {
+       background: transparent;
+      color: #EBFCFB;
+      font-size: 9px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+  
+
+      padding: 0px;
+      border: none;
+      border-radius: 0px;
+     
+      transition: 0.2s ease;
+      position: relative
+}
+
+.character-chip-content img {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 0%;
+      border: none;
+      transition: 0.2s ease
+}
+.character-chip input:checked + .character-chip-content img {
+      outline: none;
+  filter:
+    drop-shadow(3px 0 0 #8B65A4)
+    drop-shadow(-3px 0 0 #8B65A4)
+    drop-shadow(0 3px 0 #8B65A4)
+    drop-shadow(0 -3px 0 #8B65A4);
+}
+.character-chip-content img {
+      transition: filter 0.2s ease, transform 0.2s ease}
+
+
+
+.character-chip input:checked + .character-chip-content {
+  color: #DCCAE8;
+}
+
+.character-chip input:focus-visible + .character-chip-content img {
+  outline: 2px solid #EBFCFB;
+  outline-offset: 3px
+
+}
+.importance-chips .filter-chip > span {
+      text-align: center;
+      min-width: 24px;
+      font-size: 20px;
+      line-height: 1;
+      padding: 4px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+}
 
 /*pc hover*/
 @media (hover: hover) and (pointer: fine) {
@@ -1114,7 +1229,7 @@ color: var(--main-text);
   border-color: var(--accent);
 }
 :root[data-theme="dark"] .intro-description {
-  color: #c8c6ce;
+  color: var(--main-text);
 }
 :root[data-theme="dark"] .importance-scale {
   background-color: #47266E;
@@ -1205,7 +1320,7 @@ color: var(--main-text);
 }
 :root[data-theme="dark"] .guide-search input {
 
-  background-color: #47266E;
+  background-color: var(--input-bg);
   color: var(--input-text);
   border-color: var(--border);
 }

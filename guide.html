@@ -35,6 +35,7 @@
     🌐︎
     </a>
    </nav>
+    <section id="home">
    <p class="main-title">
    ✦ REI SAKUMA GUIDE ✦
    </p>
@@ -93,21 +94,168 @@ All stories featuring Rei have been read and evaluated as objectively as possibl
  
 </div>
   </div>
- 
-       <section id="home">
-        <h1>sakuma rei guide yadda</h1>
-        <p>insert revelance scale etc etc</p>
-
-        <a href="#projects" class="scroll-button">
+   <a href="#projects" class="scroll-button">
             check out the stories! ↓
         </a>
+ 
+    
     </section>
 
     
 
     <section id="projects">
-        <h1>stories!!</h1>
-        <p>all the story cards go here</p>
+       <div class="guide-controls">
+ <div class="guide-control-panel">
+ <div class="guide-search">
+  <label for="story-search">Search</label>
+   <input
+    type="search"
+    id="story-search"
+    placeholder="Search by events, characters, relevance...">
+ </div>
+
+ <form class="guide-filter-panel" id="guide-filter-form">
+ <div class="guide-filter-heading">
+  <h4>Filters</h4>
+<button type="reset">Clear filters</button>
+ </div>
+
+  <fieldset class="guide-filter-section">
+   <legend>Era</legend>
+   <div class="filter-chips">
+    <label class="filter-chip">
+     <input type="checkbox" name="era" value="es!">
+     <span>ES!</span>
+    </label>
+  
+    <label class="filter-chip">
+     <input type="checkbox" name="era" value="es!!">
+     <span>ES!!</span>
+    </label>
+     </div>
+  </fieldset>
+  
+   <fieldset class="guide-filter-section">
+   <legend>Story Type</legend>
+   <div class="filter-chips">
+    <label class="filter-chip">
+     <input type="checkbox" name="storyType" value="event">
+     <span>Event</span>
+    </label>
+  
+    <label class="filter-chip">
+     <input type="checkbox" name="storyType" value="scout">
+     <span>Scout</span>
+    </label>
+   
+   
+    <label class="filter-chip">
+     <input type="checkbox" name="storyType" value="main">
+     <span>Main</span>
+    </label>
+  
+
+    <label class="filter-chip">
+     <input type="checkbox" name="storyType" value="idol">
+     <span>Idol</span>
+    </label>
+   
+  
+    <label class="filter-chip">
+     <input type="checkbox" name="storyType" value="sub">
+     <span>Sub</span>
+    </label>
+  
+
+    <label class="filter-chip">
+     <input type="checkbox" name="storyType" value="other">
+     <span>Other</span>
+    </label>
+     </div>
+  </fieldset>
+  
+<fieldset class="guide-filter-section">
+  <legend>Unit</legend>
+  <div class="filter-chips" id="unit-filter-chips">
+  </div>
+</fieldset>
+ 
+    <fieldset class="guide-filter-section character-filter-section">
+     <legend>Characters</legend>
+     <div class="character-filter-grid" id="character-filter-grid">
+    
+     </div>
+    </fieldset>
+  
+ <fieldset class="guide-filter-section">
+   <legend>Season</legend>
+   <div class="filter-chips">
+    <label class="filter-chip">
+     <input type="checkbox" name="season" value="spring">
+     <span>Spring</span>
+    </label>
+     
+    <label class="filter-chip">
+     <input type="checkbox" name="season" value="summer">
+     <span>Summer</span>
+    </label>
+     
+    <label class="filter-chip">
+     <input type="checkbox" name="season" value="fall">
+     <span>Fall</span>
+    </label>
+     
+    <label class="filter-chip">
+     <input type="checkbox" name="season" value="winter">
+     <span>Winter</span>
+    </label>
+     </div>
+   
+ </fieldset>
+
+<fieldset class="guide-filter-section">
+ <legend>Importance</legend>
+  <div class="filter-chips importance-chips">
+          <label class="filter-chip">
+            <input type="checkbox" name="importance" value="1">
+            <span>✦✧✧✧✧</span>
+          </label>
+   
+          <label class="filter-chip">
+            <input type="checkbox" name="importance" value="2">
+            <span>✦✦✧✧✧</span>
+          </label>
+     
+          <label class="filter-chip">
+            <input type="checkbox" name="importance" value="3">
+            <span>✦✦✦✧✧</span>
+          </label>
+        
+          <label class="filter-chip">
+            <input type="checkbox" name="importance" value="4">
+            <span>✦✦✦✦✧</span>
+          </label>
+         
+          <label class="filter-chip">
+            <input type="checkbox" name="importance" value="5">
+            <span>✦✦✦✦✦</span>
+          </label>
+</div>
+</fieldset>
+ </form>
+</div>
+</div>
+      <hr class="section-divider">
+
+    <section class="story-list" id="story-list">
+  <h3 class="list-heading">Reading Guide</h3>
+  <p id="story-result-count" class="story-result-count">
+    Loading stories...
+  </p>
+  <div class="story-grid" id="story-grid">
+    <p>Loading stories...</p>
+  </div>
+</section>
 
         <a href="#home" class="scroll-button">
             Back to top ↑

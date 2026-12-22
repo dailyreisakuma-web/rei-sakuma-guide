@@ -777,6 +777,7 @@ margin-bottom: 7px;
       align-items: center;
       justify-content: center
 }
+
 /*pc hover*/
 @media (hover: hover) and (pointer: fine) {
 
