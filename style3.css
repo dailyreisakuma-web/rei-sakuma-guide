@@ -237,3 +237,12 @@ body {
   align-items: center;
   justify-content: center;
 }
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+
+.welcome,
+.about {
+  scroll-snap-align: start;
+}
