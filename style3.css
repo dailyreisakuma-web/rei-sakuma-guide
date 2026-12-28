@@ -1,5 +1,5 @@
 :root {
-  --purple: #74289a;
+  --purple: #47266E;
   --purple-deep: #32103f;
   --purple-light: #f5eef8;
   --ink: #211a25;
@@ -18,7 +18,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(82, 9, 110, 0.96);
+  background: #47266E;
   border-bottom: 1px solid #390f4b;
   backdrop-filter: blur(12px);
 }
@@ -77,7 +77,7 @@ body {
   gap: 1.6rem;
   text-align: center;
   color: #160d1b;
-  background: linear-gradient(145deg, #812fa6 0%, #70248f 55%, #8a35ac 100%);
+  background: linear-gradient(145deg, #47266E 0%, #47266E 55%, #47266E 100%);
 }
 .welcome-panel h1 {
   margin: 0;
