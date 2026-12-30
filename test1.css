@@ -54,16 +54,17 @@ body {
 
 .main-box {
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: center;
     gap: 40px;
-   
-    padding-left: 300px;
-    margin: 40px auto;
-    max-width: 1200px;
+    width: 100%;
+   box-sizing: border-box;
+    
+    margin: 0 auto;
+    max-width: 940px;
 }
 .left-rei {
-    width: 350px;
+    width: 250px;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -97,12 +98,22 @@ body {
       letter-spacing: 1px;
       font-size: 14px;
       
+
+      
      
 }
 
 .rei-info {
-    flex: 1;
-    padding-left: 0px;
+    flex-shrink: 0;
+    height: 400px;
+    width: 650px;
+    
+    padding: 10px;
+    border: 4px solid #47266e;
+   box-sizing: border-box;
+    border-radius: 10px;
+    
+    
 
 }
 .rei-deets b {
@@ -118,6 +129,7 @@ body {
 color: #47266e;
 font-weight: bold;
 }
+
 
 .rei-info-img {
     display: flex;
@@ -140,12 +152,34 @@ font-weight: bold;
     font-size: 16px;
     
 }
+
+.rei-deets h4 {
+    color:  #47266E;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    padding-left: 10px;
+   
+}
+
+.rei-deets p {
+color:  #47266E;
+    font-size: 14px;
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
 .check-relationship {
 background-color: #47266e;
 color: #ffffff;
 padding: 6px 10px;
+margin: 20px auto;
+align-items: center;
+text-align: center;
 border-radius: 5px;
-width: 250px
+width: 250px;
+box-sizing: border-box;
 }
 
 .page-section {
@@ -233,3 +267,44 @@ width: 250px
     margin: 0;
     text-align: left;
   }
+
+  /*dropdown*/
+  .rei-card-wrapper {
+    width: fit-content;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 40px auto
+  }
+.rei-details-inside {
+    color:#47266e;
+    white-space: pre-line;
+
+}
+.rei-details-dropdown {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    color:#47266E;
+    font-size: 16px;
+    background-color: #ffffff;
+    border: 2px solid #47266E;
+    outline: 1px solid #47266E;
+    border-radius: 8px;
+    margin: 0
+}
+.rei-details-dropdown[hidden] {
+    display: none
+}
+.rei-details-inside {
+    color: #47266E;
+    white-space: pre-line;
+}
+.check-relationship {
+    display: block;
+    width: 250px;
+    margin: 20px auto;
+    cursor: pointer;
+    font-family: inherit;
+}
