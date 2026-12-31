@@ -1,3 +1,9 @@
+@font-face {
+    font-family: 'Against';
+    src: url('fonts/against-regular.ttf') format('truetype')
+    
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -5,11 +11,42 @@ html {
 .nav-header {
     background-color: #47266e;
     position: sticky;
-    border-bottom: 30px solid #47266e;
+    border-bottom: 5px solid #47266e;
     z-index: 10;
     top: 0;
     
-
+.nav {
+  width: min(100% - 2rem, 1000px);
+  min-height: 68px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.5rem, 3vw, 2.4rem);
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  color: #e6dcea;
+  text-decoration: none;
+  font-size: .9rem;
+  white-space: nowrap;
+  padding: .55rem .25rem;
+  border-bottom: 2px solid transparent;
+}
+.nav-link svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: 0 0 auto;
+  margin-bottom: -5px;
+}
 }
 h3 {
     font-size: 16px;
@@ -116,6 +153,10 @@ body {
     
 
 }
+
+
+
+
 .rei-deets b {
     color: #47266e;
     
@@ -124,6 +165,11 @@ body {
     margin-bottom: 15px;
     color: #b26eed;
     line-height: 1.5;
+    color: #47266E;
+    font-size: 16px;
+    margin-top: 0;
+    text-align: justify;
+      padding-left: 10px;
 }
 .rei-relationships h2 {
 color: #47266e;
@@ -346,6 +392,7 @@ box-sizing: border-box;
 .rei-top p {
     font-size: 16px;
      margin: 10px 0;
+     font-weight: bold;
 }
 
 .rei-middle-text {
@@ -353,11 +400,14 @@ box-sizing: border-box;
     color: #47266E;
     text-align: center;
      margin: 10px 0;
+       font-family: 'Against', serif;
+       font-weight: bold;
 }
 
 .rei-top {
     font-size: 16px;
      margin: 10px 0;
+     font-weight: bold;
 }
 
 .rei-bottom h5 {
@@ -370,6 +420,7 @@ box-sizing: border-box;
     font-size: 12px;
     text-align: center;
      margin: -20px 0;
+     font-weight: bold;
 }
 
 .rei-relation {
