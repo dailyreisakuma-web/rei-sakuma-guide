@@ -24,6 +24,37 @@ html {
   justify-content: center;
   gap: clamp(.5rem, 3vw, 2.4rem);
 }
+.theme-toggle {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px;
+  background: transparent;
+  border: 1px solid #DCCAE8;
+  border-radius: 50%;
+  color: #EBFCFB;
+  font-family: inherit;
+  font-size: 20px;
+
+  cursor: pointer;
+  z-index: 10
+}
+
+.theme-toggle:hover {
+  background-color: #60447D;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #EBFCFB;
+  outline-offset: 3px
+}
+
 .nav-link {
   display: inline-flex;
   align-items: center;
@@ -98,25 +129,33 @@ body {
    box-sizing: border-box;
     
     margin: 0 auto;
-    max-width: 940px;
+   
 }
 .left-rei {
-    width: 250px;
+    width: 200px;
+    height: 320px;
     display: flex;
     flex-direction: column;
     gap: 15px;
     flex-shrink: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+     border: 4px solid #47266e;
+    border-radius: 8px;
+    outline: 1px solid #47266e;
 }
 
 
 .left-rei img {
      width: 100%;
-    height: 400px;
+    height: 320px;
     object-fit: cover;
     border: 4px solid #47266e;
     border-radius: 8px;
     outline: 1px solid #47266e;
     box-sizing: border-box;
+    transform: scale(1.4);
+   object-position: 50% 40px;
     
  
 }
@@ -142,13 +181,14 @@ body {
 
 .rei-info {
     flex-shrink: 0;
-    height: 400px;
+    height: 320px;
     width: 650px;
     
     padding: 10px;
     border: 4px solid #47266e;
    box-sizing: border-box;
     border-radius: 10px;
+    position: relative;
     
     
 
@@ -205,6 +245,8 @@ font-weight: bold;
     font-weight: bold;
     font-style: italic;
     padding-left: 10px;
+    margin-bottom: 2px;
+    margin-top: 10px;
    
 }
 
@@ -226,6 +268,7 @@ text-align: center;
 border-radius: 5px;
 width: 250px;
 box-sizing: border-box;
+
 }
 
 .page-section {
@@ -254,9 +297,74 @@ box-sizing: border-box;
     text-decoration: none;
     cursor: pointer;
 }
+
 .importance-scale {
-    width: calc(100% - 24px);
-    margin: 25px auto;
+        background-color: #47266E;
+  margin: 42px auto;
+        padding: 30px 20px;
+  max-width: 800px;
+  border-radius: 8px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.scale-heading {
+            color: #EBFCFB;
+        font-size: 16px;
+  letter-spacing: 3px;
+  margin: 0 0 15px;
+}
+
+.scale-items {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.scale-item {
+  flex: 1;
+  min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center
+}
+.scale-stars {
+color: #ffffff;
+  font-size: 26px;
+  letter-spacing: 4px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 0 0 6px;
+      height: 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+       outline: 0.5px solid white;
+      outline-style: 0.5px solid white;
+      border-radius: 8px;
+}
+.scale-name {
+  color: #DCCAE8;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0
+}
+
+.scale-footer {
+        color: #fffeff;
+      font-size: 10px;
+      margin-top: 14px;
+      letter-spacing: 1px;
+      padding-bottom: 12px;
+}
+@media (max-width: 600px) {
+.importance-scale {
+    width: calc(100% - 10px);
+    margin: 15px auto;
     box-sizing: border-box
   }
   .importance-scale .scale-items {
@@ -313,11 +421,12 @@ box-sizing: border-box;
     margin: 0;
     text-align: left;
   }
+}
 
   /*dropdown*/
   .rei-card-wrapper {
-    width: fit-content;
-    max-width: 100%;
+    width: 100%;
+    max-width: 865px;
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -361,10 +470,11 @@ box-sizing: border-box;
 .check-relationship {
     display: block;
     width: 250px;
-    margin: 20px auto;
+    margin: 20px auto 0;
     cursor: pointer;
     font-family: inherit;
-    margin-top: 100px;
+    margin-top: 50px
+   
 }
 
 .rei-top-images {
@@ -436,7 +546,16 @@ box-sizing: border-box;
     object-fit: contain;
 }
 
+.rei-chibi-corner {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    right: 12px;
+    bottom: 12px;
+}
 
+ 
 /*
 <div class="rei-details-dropdown" id="rei-details-dropdown" hidden>
 <div class="rei-details-inside">
